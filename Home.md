@@ -1,5 +1,3 @@
-Welcome to the Daily-Metal-Prices Plans.
-
 This repository holds the scripts aiming to do the following
 1. Fetch data about the price of 4 metals Gold, Silver, Platinum, and Palladium.
 2. Save the price in a database 
